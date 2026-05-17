@@ -1,0 +1,5 @@
+{
+  "/citizen/page": "app/citizen/page.js",
+  "/page": "app/page.js",
+  "/zimamoto/page": "app/zimamoto/page.js"
+}
